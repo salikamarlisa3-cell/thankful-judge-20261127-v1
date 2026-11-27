@@ -16,7 +16,8 @@ const OUTPUT_PATH = "/output/entry.txt";
 // the pacing: the reader is meant to slow down.
 const PARAGRAPHS: string[] = [
   "Thank you for reading to the end.",
-  "You read everything that arrives — the polished pieces and the clumsy ones, the ones typed in a hurry in the small hours. You give each of them the same slow minute. You finish the last line before you judge the first.",
+  "You read everything that arrives — the polished pieces and the clumsy ones, the ones typed in a hurry in the small hours. You give each of them the same slow minute.",
+  "You finish the last line before you judge the first.",
   "Nobody thinks to thank the reader. The writers take the prizes home. But nothing we make exists until someone has sat with it, quietly, all the way through.",
   "So this one asks nothing of you. It is just a chair that stays pulled up, a warm drink cooling beside the page, and a small light left on — because someone is glad you stayed.",
   "You stayed. That was the whole gift, and it was yours to give all along.",
